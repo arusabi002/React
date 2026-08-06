@@ -1,0 +1,94 @@
+@use 'variables';
+@use 'mixins';
+@use 'buttons';
+
+.footer {
+    min-width: fit-content;
+    @include mixins.flex-row;
+    background-color: variables.$quinary-color;
+    padding: 64px 165px;
+    gap: 125px;
+    justify-content: center;
+
+    .footer-block {
+        @include mixins.flex-row;
+        gap: 30px;
+    }
+
+    .footer-column__first {
+        @include mixins.flex-column;
+        gap: 40px;
+    }
+
+    .paragraph-block {
+        width: 350px;
+        @include mixins.flex-column;
+        gap: 8px;
+    }
+
+    .paragraph-block p {
+        color: variables.$quaternary-color;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0%;
+    }
+
+    .footer-column {
+        @include mixins.flex-column;
+        gap: 24px;
+
+        .footer-column__title {
+            color: variables.$senary-color;
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 28px;
+            letter-spacing: 0%;
+        }
+
+        .footer-list {
+            width: 160px;
+            @include mixins.flex-column;
+            gap: 12px;
+
+            a {
+                color: variables.$quaternary-color;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 20px;
+                letter-spacing: 0%;
+            }
+        }
+
+        .search-box {
+            width: 255px;
+            box-sizing: border-box;
+            background-color: rgba(variables.$senary-color, 0.2);
+            border-radius: 8px;
+            padding: 11px 12px;
+            @include mixins.flex-row;
+            justify-content: space-between;
+
+            input {
+                border: none;
+                outline: none;
+                background-color: transparent;
+                color: variables.$septenary-color;
+            }
+
+            input::placeholder {
+                color: variables.$septenary-color;
+                opacity: 1;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 20px;
+                letter-spacing: 0%;
+
+            }
+        }
+
+
+    }
+
+
+}

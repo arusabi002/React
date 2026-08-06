@@ -1,0 +1,35 @@
+@use 'variables';
+
+@mixin btn {
+    width: fit-content;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+@mixin primary-btn {
+    @include btn;
+    background-color: variables.$primary-color;
+    color: variables.$senary-color;
+}
+
+@mixin secondary-btn {
+    @include btn;
+    background-color: transparent;
+    color: variables.$primary-color;
+}
+
+@mixin primaryBig-btn {
+    @include primary-btn;
+    border-radius: 4px;
+    padding: 14px 32px;
+    font-size: 16px;
+    line-height: 24px;
+    line-height: 24px;
+
+}

@@ -1,0 +1,23 @@
+:root {
+ --white: #fff;
+ --pink: #e74694;
+ --black: #000000;
+ --green: #0e9f6e;
+ --red-700: #c81e1e;
+ --red-800: #9b1c1c;
+}
+
+body {
+ background: var(--white);
+ color: var(--black);
+ transition: background 0.3s, color 0.3s;
+}
+
+.dark-theme {
+ --white: #2A2E32;
+ --pink: #bf125d;
+ --black: #ffffff;
+ --green: #bcf0da;
+ --red-700: #f98080;
+ --red-800: #f05252;
+}
