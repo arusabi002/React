@@ -1,0 +1,28 @@
+.header {
+  padding-block: 80px;
+  text-align: center;
+  color: var(--black);
+  background-color: var(--lavender);
+}
+.header h1 {
+  margin-bottom: 4px;
+}
+.header p {
+  opacity: 0.6;
+}
+
+.body {
+  margin-block: 128px;
+  width: 768px;
+  margin-inline: auto;
+}
+.body h2 {
+  margin-bottom: 32px;
+}
+.body p {
+  margin-right: 6px;
+  color: var(--dark-grey);
+}
+.body h3 {
+  margin: 32px 0 24px 0;
+}

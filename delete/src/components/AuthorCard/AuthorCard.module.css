@@ -1,0 +1,48 @@
+.card {
+  width: 296px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 40px;
+  background-color: var(--light-grey);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+.card:hover {
+  background-color: var(--light-yellow);
+  transform: scale(1.02);
+}
+.image {
+  margin-bottom: 20px;
+  transition: opacity 0.2s ease;
+}
+.image:hover {
+  opacity: 0.85;
+}
+.name {
+  color: var(--black);
+  transition: color 0.2s ease;
+}
+.name:hover {
+  color: var(--purple);
+}
+.role {
+  margin-bottom: 20px;
+  color: var(--medium-grey);
+}
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+.social a {
+  transition: opacity 0.2s ease;
+}
+.social a:hover {
+  opacity: 0.7;
+}
+.social img {
+  width: 16px;
+  height: 16px;
+}

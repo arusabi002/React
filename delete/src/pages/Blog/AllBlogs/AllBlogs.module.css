@@ -1,0 +1,53 @@
+.allBlogs {
+  padding-block: 64px;
+}
+
+.title {
+  margin-bottom: 31px;
+  color: var(--black);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--medium-grey);
+  opacity: 0.32;
+  margin-bottom: 64px;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.pagination {
+  margin-top: 64px;
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+}
+.prev,
+.next {
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+.prev {
+  color: var(--medium-grey);
+}
+.next {
+  color: var(--black);
+}
+.prev:hover,
+.next:hover {
+  opacity: 0.7;
+}
+.prev:focus-visible,
+.next:focus-visible {
+  opacity: 0.7;
+  outline: 2px solid var(--purple);
+  outline-offset: 4px;
+}

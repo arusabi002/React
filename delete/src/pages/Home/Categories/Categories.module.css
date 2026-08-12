@@ -1,0 +1,16 @@
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  text-align: center;
+  color: var(--black);
+}
+.left {
+  text-align: left;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}

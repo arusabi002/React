@@ -1,0 +1,69 @@
+.wrapper {
+  background-color: var(--lavender);
+}
+.container {
+  width: 1024px;
+  margin-inline: auto;
+}
+
+.header {
+  padding-top: 128px;
+  display: flex;
+  gap: 32px;
+}
+.header > img {
+  width: 251px;
+  height: 100%;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: var(--black);
+}
+.content p {
+  width: 645px;
+  color: var(--medium-grey);
+}
+.social {
+  display: flex;
+  gap: 16px;
+}
+.social img {
+  width: 16px;
+  height: 16px;
+}
+
+.pattern {
+  margin-top: 104px;
+  height: 24px;
+  display: flex;
+}
+.yellow {
+  flex: 1;
+  background-color: var(--yellow);
+}
+.purple {
+  width: 271.9336242675781px;
+  background-color: var(--purple);
+}
+
+.blog {
+  margin-block: 128px;
+}
+.blog h1 {
+  margin-bottom: 64px;
+  color: var(--black);
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+.cards h2 {
+  margin-right: 20px;
+}
+.cards img {
+  width: 412px;
+}

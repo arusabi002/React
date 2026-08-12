@@ -1,0 +1,68 @@
+.section {
+  padding-top: 128px;
+  color: var(--black);
+}
+.featuredPosts {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+.featuredPost {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.postWrapper {
+  width: 733px;
+  padding: 32px;
+  border: 1px solid rgba(109, 110, 118, 0.1);
+}
+.postImage {
+  width: 100%;
+  max-width: 669px;
+  display: block;
+}
+.meta {
+  margin-top: 32px;
+  color: var(--dark-grey);
+}
+.featuredTitle {
+  margin-block: 16px;
+}
+.description {
+  max-width: 551px;
+  margin-bottom: 32px;
+  color: var(--medium-grey);
+}
+.allPosts {
+  display: flex;
+  flex-direction: column;
+}
+.postsHeader {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.viewAll,
+.author {
+  text-decoration: none;
+  color: var(--purple);
+}
+.viewAll:hover,
+.author:hover,
+.postTitle:hover {
+  text-decoration: underline;
+}
+.post {
+  padding: 0 116px 25px 32px;
+  transition: background-color 0.2s ease;
+}
+.post:hover {
+  background-color: var(--light-yellow);
+}
+.postTitle {
+  margin-top: 8px;
+  display: inline-block;
+  color: var(--black);
+}

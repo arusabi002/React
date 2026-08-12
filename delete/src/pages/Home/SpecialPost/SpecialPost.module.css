@@ -1,0 +1,30 @@
+.specialPost {
+  padding-block: 128px;
+}
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+.image {
+  max-width: 949px;
+  width: 100%;
+}
+.content {
+  width: 706px;
+  padding: 80px;
+  position: absolute;
+  right: 0;
+  color: var(--black);
+  background-color: var(--light);
+}
+.label {
+  margin-bottom: 24px;
+}
+.title {
+  margin-bottom: 16px;
+}
+.description {
+  margin-bottom: 32px;
+  color: var(--medium-grey);
+}

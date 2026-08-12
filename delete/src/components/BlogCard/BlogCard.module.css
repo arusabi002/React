@@ -1,0 +1,37 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.image {
+  display: block;
+  width: 490px;
+  height: auto;
+}
+.content {
+  flex: 1;
+  max-width: 624px;
+}
+.titleLink {
+  color: inherit;
+}
+.category {
+  color: var(--purple);
+  transition: opacity 0.2s ease;
+}
+.category:hover,
+.category:focus-visible {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+.headline {
+  margin: 20px 0 16px;
+  color: var(--black);
+}
+.titleLink:hover .headline,
+.titleLink:focus-visible .headline {
+  text-decoration: underline;
+}
+.description {
+  color: var(--medium-grey);
+}

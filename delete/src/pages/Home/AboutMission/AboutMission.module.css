@@ -1,0 +1,55 @@
+.aboutMission {
+  display: flex;
+  flex-direction: column;
+  margin-block: 128px;
+}
+.accentBar {
+  height: 23px;
+  display: flex;
+  justify-content: flex-end;
+}
+.yellowAccent {
+  width: 779px;
+  background-color: var(--yellow);
+}
+.purpleAccent {
+  width: 282px;
+  background-color: var(--purple);
+}
+
+.content {
+  padding: 96px 0 96px 80px;
+  display: flex;
+  gap: 61px;
+  color: var(--black);
+  background-color: var(--lavender);
+}
+
+.about {
+  width: 515px;
+}
+.mission {
+  width: 516px;
+}
+
+.label {
+  margin-bottom: 24px;
+}
+.title {
+  max-width: 488px;
+  margin-bottom: 16px;
+}
+.description {
+  max-width: 511px;
+  margin-bottom: 16px;
+  color: var(--medium-grey);
+}
+.readMore {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 32px;
+  color: var(--purple);
+}
+.readMore:hover {
+  text-decoration: underline;
+}

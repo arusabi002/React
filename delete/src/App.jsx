@@ -1,48 +1,31 @@
-import { useState } from 'react'
-import './App.css'
-import Filter from './components/CategoryFilter.jsx'
-import Cart from './components/Cart.jsx'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Layout from "./layouts/Layout";
 
-const productsData = [
-  { id: 1, name: 'Книга', price: 500, category: 'Книги' },
-  { id: 2, name: 'Футболка', price: 1500, category: 'Одежда' },
-  { id: 3, name: 'Наушники', price: 3000, category: 'Электроника' },
-  { id: 4, name: 'Штаны', price: 2000, category: 'Одежда' },
-  { id: 5, name: 'Телефон', price: 25000, category: 'Электроника' },
-];
+import Home from "./pages/Home/Home";
+import Blog from "./pages/Blog/Blog";
+import BlogPost from "./pages/BlogPost/BlogPost";
+import About from "./pages/About/About";
+import Category from "./pages/Category/Category";
+import Author from "./pages/Author/Author";
+import Contact from "./pages/Contact/Contact";
+import Privacy from "./pages/Privacy/Privacy";
 
 function App() {
-  const [total, settotal] = useState(0);
-  const [cat, setcat] = useState("all");
-  const [cart, setCart] = useState([]);
-
-  function addToCart(name, cost) {
-    settotal((prev) => prev + cost);
-    setCart((prev) => [...prev, name]);
-  }
-
   return (
-    <>
-      <select
-        id="cat"
-        onChange={(e) => setcat(e.target.value)}
-      >
-        <option value="all">Всё</option>
-        <option value="Книги">Книги</option>
-        <option value="Одежда">Одежда</option>
-        <option value="Электроника">Электроника</option>
-      </select>
-
-      <h1 id="total">{total}</h1>
-
-      <Filter
-        itemList={productsData}
-        category={cat}
-        addToCart={addToCart}
-      />
-
-      <Cart cart={cart} />
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="blog" element={<Blog />} />
+          <Route path="blog-post" element={<BlogPost />} />
+          <Route path="about" element={<About />} />
+          <Route path="category" element={<Category />} />
+          <Route path="author" element={<Author />} />
+          <Route path="contact" element={<Contact />} />
+          <Route path="privacy" element={<Privacy />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 

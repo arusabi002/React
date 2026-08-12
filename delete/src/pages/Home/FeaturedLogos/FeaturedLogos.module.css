@@ -1,0 +1,21 @@
+.featuredIn {
+  padding: 96px 29px 96px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heading {
+  color: var(--medium-grey);
+}
+.heading p {
+  opacity: 0.6;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 73.75px;
+  opacity: 0.8;
+  cursor: pointer;
+}

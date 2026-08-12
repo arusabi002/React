@@ -1,0 +1,11 @@
+.authors {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  text-align: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}

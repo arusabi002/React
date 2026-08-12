@@ -1,10 +1,11 @@
 import { useState, useEffect } from "react";
 
-function useTimer(initialValue = 25) {
+function useTimer(initialValue = 25, inputValue) {
     const [timeLeft, setTimeLeft] = useState(initialValue * 60);
     const [isRunning, setRunning] = useState(false);
 
     const start = () => {
+        setTimeLeft(inputValue * 60);
         setRunning(true);
     }
 
@@ -14,6 +15,7 @@ function useTimer(initialValue = 25) {
 
     const reset = () => {
         setTimeLeft(initialValue * 60);
+        setRunning(false);
     }
 
     useEffect(() => {

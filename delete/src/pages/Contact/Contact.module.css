@@ -1,0 +1,81 @@
+.contact {
+  width: 768px;
+  margin: 128px auto;
+  color: var(--black);
+}
+
+.heading {
+  margin-bottom: 64px;
+  text-align: center;
+}
+.heading h1 {
+  margin: 12px 0 24px 0;
+}
+.heading p:first-child {
+  font-weight: 900;
+}
+.heading p:last-child {
+  color: var(--medium-grey);
+}
+
+.info * {
+  color: var(--light);
+}
+.info {
+  padding: 48px 64px;
+  margin-bottom: 32px;
+  display: flex;
+  gap: 42px;
+  background-color: var(--purple);
+}
+.info p {
+  font-family: "Inter", sans-serif;
+  opacity: 0.6;
+}
+
+.hours {
+  width: 294px;
+}
+.reach {
+  width: 294.35px;
+}
+.divider {
+  margin-block: 16px;
+  height: 1px;
+  background-color: var(--light);
+  opacity: 0.1;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.input,
+.select {
+  padding: 23px;
+  border: 1px solid rgba(109, 110, 118, 0.502);
+}
+.select {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.input::placeholder {
+  color: inherit;
+}
+.selectArrow {
+  margin-right: 40px;
+  width: 7px;
+  height: 7px;
+  border-right: 2.25px solid var(--black);
+  border-bottom: 2.25px solid var(--black);
+  transform: rotate(45deg);
+}
+.form button {
+  width: 100%;
+}
+textarea {
+  min-height: 144px;
+}

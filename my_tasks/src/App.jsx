@@ -3,9 +3,9 @@
 // import Whirl from './2_whirl/Whirl'
 // import Nexcent from "./3_nexcent/Nexcent"
 // import ClassWork_4 from './4_cart/ClassWork_4'
-import Store from "./4_cart/Store"
+// import Store from "./4_cart/Store"
 // import ClassWork_5 from "./5_timer/ClassWork_5"
-// import Timer from "./5_timer/Timer"
+import Timer from "./5_timer/Timer"
 // import ClassWork_6 from './6_toDoList/ClassWork_6'
 // import ToDoList from "./6_toDoList/ToDoList"
 // import ClassWork_7 from './7_t/ClassWork_7'
@@ -35,9 +35,9 @@ function App() {
       {/* <Whirl /> */}
       {/* <Nexcent /> */}
       {/* <ClassWork_4  name={"Aru"}/> */}
-      <Store />
+      {/* <Store /> */}
       {/* <ClassWork_5/> */}
-      {/* <Timer /> */}
+      <Timer />
       {/* <ClassWork_6 /> */}
       {/* <ToDoList /> */}
       {/* <ClassWork_7 /> */}

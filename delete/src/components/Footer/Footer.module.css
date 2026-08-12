@@ -1,0 +1,80 @@
+.footer {
+  color: var(--light);
+  background-color: var(--black);
+}
+.container {
+  padding: 60px 0 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: 54.6px;
+}
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.navLink {
+  color: var(--light);
+  transition: color 0.2s ease;
+}
+.navLink:hover {
+  color: var(--yellow);
+}
+
+.newsletter {
+  padding: 80px 64px;
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.newsletter h2 {
+  letter-spacing: -2px;
+}
+.form {
+  display: flex;
+  gap: 24px;
+}
+.input {
+  width: 323px;
+  padding: 14px 25px;
+  border: 1px solid var(--dark-grey);
+  font-family: "Inter", sans-serif;
+  outline: none;
+  color: var(--light);
+  background-color: transparent;
+}
+.input:focus {
+  border-color: var(--yellow);
+  box-shadow: 0 0 0 2px rgba(255, 208, 80, 0.2);
+}
+.input::placeholder {
+  color: var(--medium-grey);
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.contact {
+  font-style: unset;
+  opacity: 0.7;
+}
+.social {
+  width: 144px;
+}
+.socialList {
+  display: flex;
+  justify-content: space-between;
+}

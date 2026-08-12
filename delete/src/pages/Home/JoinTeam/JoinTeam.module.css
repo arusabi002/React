@@ -1,0 +1,19 @@
+.joinTeam {
+  padding-block: 128px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 16px;
+  max-width: 414px;
+  color: var(--black);
+}
+
+.description {
+  margin-bottom: 32px;
+  max-width: 405px;
+  color: var(--medium-grey);
+}

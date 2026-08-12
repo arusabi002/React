@@ -1,0 +1,123 @@
+.layout {
+  height: 712px;
+  margin-top: 80px;
+  position: relative;
+}
+.about {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  margin: 0 38px 0 109px;
+  width: 1133px;
+  height: 356px;
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  color: var(--black);
+}
+.headline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 624px;
+  padding: 64px;
+  height: inherit;
+  background-color: var(--light);
+}
+.about p:last-of-type {
+  color: var(--dark-grey);
+}
+
+.overview {
+  position: absolute;
+  bottom: 0;
+}
+.stats {
+  width: 630px;
+  position: absolute;
+  bottom: 0;
+  left: 119px;
+  background-color: var(--yellow);
+}
+.numbers {
+  padding: 32px 48px;
+  display: flex;
+  justify-content: space-between;
+}
+.card {
+  color: var(--black);
+}
+.pattern {
+  display: flex;
+  width: 861.90625px;
+  height: 23px;
+}
+.purple {
+  flex: 1;
+  background-color: var(--purple);
+}
+.yellow {
+  width: 550px;
+  background-color: var(--yellow);
+}
+
+.mivision {
+  padding: 128px 108px 64px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  color: var(--black);
+  background-color: var(--lavender);
+}
+.mission h3,
+.vision h3 {
+  margin-top: 24px;
+  margin-right: 40px;
+}
+.mission p:last-of-type,
+.vision p:last-of-type {
+  margin-top: 16px;
+  color: var(--medium-grey);
+}
+
+.team {
+  margin-block: 128px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  color: var(--black);
+}
+.team img {
+  width: 681px;
+}
+
+.start {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  color: var(--black);
+}
+.start img {
+  width: 624px;
+}
+.content {
+  width: 519px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.authors {
+  margin-top: 91px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  text-align: center;
+  color: var(--black);
+}
+.cards {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  row-gap: 32px;
+}
