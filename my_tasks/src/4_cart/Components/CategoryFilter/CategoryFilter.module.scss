@@ -1,0 +1,25 @@
+.nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 16px;
+
+    button {
+        outline: none;
+        border: none;
+
+        background-color: #F9F9F9cc;
+        color: #4F4446;
+
+        border-radius: 9999px;
+
+        box-sizing: border-box;
+        padding: 8px 24px;
+
+
+    }
+
+    .active {
+        background-color: #78555E;
+        color: #fff;
+    }
+}

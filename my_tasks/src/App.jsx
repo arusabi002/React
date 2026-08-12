@@ -3,7 +3,7 @@
 // import Whirl from './2_whirl/Whirl'
 // import Nexcent from "./3_nexcent/Nexcent"
 // import ClassWork_4 from './4_cart/ClassWork_4'
-// import Store from "./4_cart/Store"
+import Store from "./4_cart/Store"
 // import ClassWork_5 from "./5_timer/ClassWork_5"
 // import Timer from "./5_timer/Timer"
 // import ClassWork_6 from './6_toDoList/ClassWork_6'
@@ -12,7 +12,7 @@
 // import Axiosss from "./7_t/Axiosss"
 // import ClassWork_8 from "./8_context/ClassWork_8"
 // import ClassWork_9 from "./9_routing/ClassWork_9"
-import ClassWork_10 from "./10_optimization/ClassWork_10"
+// import ClassWork_10 from "./10_optimization/ClassWork_10"
 
 
 function App() {
@@ -35,7 +35,7 @@ function App() {
       {/* <Whirl /> */}
       {/* <Nexcent /> */}
       {/* <ClassWork_4  name={"Aru"}/> */}
-      {/* <Store /> */}
+      <Store />
       {/* <ClassWork_5/> */}
       {/* <Timer /> */}
       {/* <ClassWork_6 /> */}
@@ -44,7 +44,7 @@ function App() {
       {/* <Axiosss /> */}
       {/* <ClassWork_8 /> */}
       {/* <ClassWork_9 /> */}
-      <ClassWork_10 />
+      {/* <ClassWork_10 /> */}
 
     </>
   )

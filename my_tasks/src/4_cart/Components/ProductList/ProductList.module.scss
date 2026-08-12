@@ -1,0 +1,10 @@
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+
+    height: 445px;
+
+    overflow: scroll;
+    scrollbar-width: none;
+}

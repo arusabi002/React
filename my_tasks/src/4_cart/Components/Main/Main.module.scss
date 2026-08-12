@@ -1,0 +1,19 @@
+.main {
+    align-self: center;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+
+    max-width: 1312px;
+
+
+    box-sizing: border-box;
+    padding: 48px 64px;
+
+    .section {
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+    }
+}

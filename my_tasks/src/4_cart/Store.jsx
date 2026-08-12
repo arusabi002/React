@@ -1,17 +1,22 @@
-import ProductList from "./ProductList";
-import CategoryFilter from "./CategoryFilter";
-import Cart from "./Cart";
+
 import { useState } from "react";
+import { Header } from "./Components/Header/Header";
+import { Main } from "./Components/Main/Main";
+import { ShopContext } from "./Context/ShopContext";
+import { Footer } from "./Components/Footer/Footer";
 
 import 'bootstrap/dist/css/bootstrap.min.css';
 
+import './styles/Store.scss';
+
+
 function Store() {
     const productsData = [
-        { id: 1, name: 'Книга', price: 500, category: 'Книги' },
-        { id: 2, name: 'Футболка', price: 1500, category: 'Одежда' },
-        { id: 3, name: 'Наушники', price: 3000, category: 'Электроника' },
-        { id: 4, name: 'Штаны', price: 2000, category: 'Одежда' },
-        { id: 5, name: 'Телефон', price: 25000, category: 'Электроника' },
+        { id: 1, name: 'Книга', price: 500, category: 'Книги', image: './4_c/book.png'},
+        { id: 2, name: 'Футболка', price: 1500, category: 'Одежда', image: './4_c/tShirt.png' },
+        { id: 3, name: 'Наушники', price: 3000, category: 'Электроника', image: './4_c/headphones.png' },
+        { id: 4, name: 'Штаны', price: 2000, category: 'Одежда', image: './4_c/tShirt.png' },
+        { id: 5, name: 'Телефон', price: 25000, category: 'Электроника', image: './4_c/headphones.png' },
     ];
 
     const [selectedCategory, setSelectedCategory] = useState('Все')
@@ -27,9 +32,23 @@ function Store() {
 
     return (
         <>
-            <CategoryFilter setSelectedCategory={setSelectedCategory}/>
-            <ProductList products={filteredProducts} addToCart={addToCart}/>
-            <Cart products={cart} removeFromCart={removeFromCart}/>
+            <section className="body">
+                <Header />
+                <ShopContext.Provider value={{
+                    productsData,
+                    selectedCategory,
+                    setSelectedCategory,
+                    filteredProducts,
+                    addToCart,
+                    cart,
+                    setCart,
+                    removeFromCart,
+                }}>
+                    <Main />
+                </ShopContext.Provider>
+                <Footer />
+            </section>
+
         </>
     )
 }

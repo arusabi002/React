@@ -1,0 +1,87 @@
+.card {
+    height: 445px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    border-radius: 32px;
+
+    box-sizing: border-box;
+    padding: 16px;
+
+    background-color: #F9F9F9cc;
+
+    img {
+        border-radius: 24px;
+    }
+
+    .cardContent {
+        flex: 1;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        box-sizing: border-box;
+        padding: 0 8px 8px 8px;
+
+        .text {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+
+            h2 {
+                font-size: 16px;
+                line-height: 24px;
+                font-weight: bold;
+
+                color: #1A1C1C;
+            }
+
+            p {
+                font-size: 16px;
+                line-height: 24px;
+                font-weight: 400;
+
+                color: #4F4446;
+            }
+        }
+
+
+
+        .price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            h3 {
+                font-size: 16px;
+                line-height: 24px;
+                font-weight: bold;
+
+                color: #78555E;
+            }
+
+            button {
+                outline: none;
+                border: none;
+
+                width: 48px;
+                height: 48px;
+
+                border-radius: 9999px;
+                box-shadow: 0 4px 15px #78555E80;
+
+                background-color: #fff;
+                
+                img {
+                    width: 21px;
+                    height: 21px;
+
+                    border-radius: 0;
+                }
+            }
+        }
+    }
+}
