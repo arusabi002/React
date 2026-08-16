@@ -5,12 +5,13 @@
 // import ClassWork_4 from './4_cart/ClassWork_4'
 // import Store from "./4_cart/Store"
 // import ClassWork_5 from "./5_timer/ClassWork_5"
-import Timer from "./5_timer/Timer"
+// import Timer from "./5_timer/Timer"
 // import ClassWork_6 from './6_toDoList/ClassWork_6'
-// import ToDoList from "./6_toDoList/ToDoList"
+// import ToDoList from "./6_toDoList/toDoList/ToDoList"
 // import ClassWork_7 from './7_t/ClassWork_7'
 // import Axiosss from "./7_t/Axiosss"
 // import ClassWork_8 from "./8_context/ClassWork_8"
+import  ToDoListWithTheme  from "./6_toDoList/ToDoListWithTheme"
 // import ClassWork_9 from "./9_routing/ClassWork_9"
 // import ClassWork_10 from "./10_optimization/ClassWork_10"
 
@@ -37,12 +38,13 @@ function App() {
       {/* <ClassWork_4  name={"Aru"}/> */}
       {/* <Store /> */}
       {/* <ClassWork_5/> */}
-      <Timer />
+      {/* <Timer /> */}
       {/* <ClassWork_6 /> */}
       {/* <ToDoList /> */}
       {/* <ClassWork_7 /> */}
       {/* <Axiosss /> */}
       {/* <ClassWork_8 /> */}
+      <ToDoListWithTheme />
       {/* <ClassWork_9 /> */}
       {/* <ClassWork_10 /> */}
 
@@ -50,4 +52,4 @@ function App() {
   )
 }
 
-export default App
+export default App;

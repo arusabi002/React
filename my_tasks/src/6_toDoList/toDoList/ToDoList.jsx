@@ -1,5 +1,7 @@
-import { useState } from "react";
-import styles from "./styles/toDoList.module.scss";
+import { useContext, useState } from "react";
+import styles from "./toDoList.module.scss";
+import { ThemeContext } from "../Context/ThemeContext";
+
 
 
 // callback (прости господи) это функция, мы передаем внутрь функции, чтобы потом вызвать ее... внутри
@@ -45,6 +47,8 @@ function ToDoList() {
     const [searchTag, setSearchTag] = useState("")
     const searchNotes = searchTag === "" ? completedNotes : completedNotes.filter(note => note.text.toLowerCase().includes(searchTag))
 
+    const {darkMode, toggleTheme} = useContext(ThemeContext);
+
     return (
         <>
             <div className={styles.main}>
@@ -60,7 +64,7 @@ function ToDoList() {
                             onBlur={() => setFocus(false)}
                         />
                         <img
-                            src="6_t/Vector.svg"
+                            src="6_t/loupe.svg"
                             alt="loupe"
                             width={21} height={21}
                             style={{ "cursor": "pointer" }} />
@@ -70,14 +74,15 @@ function ToDoList() {
                         <option value="true">Complete</option>
                         <option value="false">Incomplete</option>
                     </select>
-                    <button className={styles.theme}></button>
+                    <button className={`${styles.theme} ${darkMode ? styles.dark : styles.light} `} 
+                    onClick={() => toggleTheme()}></button>
                 </div>
                 <ul className={styles.notes}>
                     {searchNotes.length === 0
                         &&
                         <div className={styles.emptyPic}>
                             <img 
-                            src="6_t/detective.png" alt="detective" 
+                            src={darkMode ? "6_t/detective-night.png" : "6_t/detective.png"} alt="detective" 
                             width={221} height={174}/>
                             <h4>Empty...</h4>
                         </div>}

@@ -1,9 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-$purple: #6C63FF;
-$white: #F7F7F7;
-$black: #252525;
+
+
 
 @mixin btn {
     border: none;
@@ -22,13 +21,7 @@ $black: #252525;
     cursor: pointer;
 }
 
-h1,
-h3,
-h4,
-p,
-input,
-hr,
-button {
+* {
     margin: 0;
     padding: 0;
 }
@@ -50,12 +43,14 @@ ul {
 
 body {
     font-family: "Kanit";
-    background-color: #fff;
+    background-color: var(--bg--color);
 
     display: flex;
     justify-content: center;
 
     height: 100%;
+
+    transition: 0.5s;
 }
 
 .main {
@@ -74,6 +69,8 @@ body {
         line-height: 100%;
         letter-spacing: 0%;
 
+        color: var(--black);
+
         margin-top: 40px;
         margin-bottom: 18px;
     }
@@ -91,14 +88,14 @@ body {
             justify-content: space-between;
             align-items: center;
 
-            border: 1px solid $purple;
+            border: 1px solid var(--border);
             border-radius: 5px;
 
             padding: 8px 16px;
             box-sizing: border-box;
 
             .prefix {
-                color: $purple;
+                color: var(--border);
 
                 font-family: "Inter";
                 font-weight: 500;
@@ -119,8 +116,10 @@ body {
                 font-size: 16px;
                 line-height: 100%;
                 letter-spacing: 0%;
+                color: var(--black);
 
-                caret-color: $purple;
+                caret-color: var(--border);
+                background-color: transparent;
             }
 
             input:focus {
@@ -129,19 +128,19 @@ body {
             }
 
             input::placeholder {
-                color: #C3C1E5;
+                color: var(--grey);
             }
         }
 
         .filter {
             height: 38px;
 
-            background-color: $purple;
-            color: $white;
+            background-color: var(--purple);
+            color: #F7F7F7;
 
             border: none;
             border-radius: 5px;
-            box-shadow: 0 0 4px 0 $purple;
+            box-shadow: 0 0 4px 0 var(--purple);
 
             padding: 10px 20px 10px 10px;
             box-sizing: border-box;
@@ -162,8 +161,8 @@ body {
             cursor: pointer;
 
             option {
-                color: $purple;
-                background-color: $white;
+                color: var(--purple);
+                background-color: var(--white);
 
                 font-weight: 400;
                 font-size: 16px;
@@ -177,15 +176,15 @@ body {
 
         .filter:focus {
             outline: none;
-            background-color: #534CC2;
+            background-color: var(--purple-darker);
 
-            border: 2px solid $purple;
+            border: 2px solid var(--purple);
         }
 
         .theme {
-            background-color: $purple;
+            background-color: var(--purple);
 
-            background-image: url("6_t/Vector (1).svg");
+
             background-repeat: no-repeat;
             background-size: 22px;
             background-position: center;
@@ -197,13 +196,24 @@ body {
             border-radius: 5px;
 
             cursor: pointer;
+
+
         }
 
         .theme:active {
-            background-color: #5850DD;
+            background-color: var(--purple-middle);
 
-            box-shadow: 0 0 4px 0 $purple;
+            box-shadow: 0 0 4px 0 var(--purple);
         }
+
+        .dark {
+            background-image: url("6_t/sun.svg");
+        }
+
+        .light {
+            background-image: url("6_t/moon.svg");
+        }
+
     }
 
     .notes {
@@ -216,13 +226,15 @@ body {
 
         .emptyPic h4 {
             margin-top: 20px;
-            
+
             font-family: "Kanit";
             font-weight: 400;
             font-size: 20px;
             line-height: 100%;
             letter-spacing: 0%;
             text-transform: capitalize;
+
+            color: var(--black);
 
         }
 
@@ -244,16 +256,16 @@ body {
                     width: 26px;
                     height: 26px;
 
-                    border: 1px solid $purple;
+                    border: 1px solid var(--purple);
                     border-radius: 2px;
 
                     cursor: pointer;
                 }
 
                 input:checked+.checkbox {
-                    background-color: $purple;
+                    background-color: var(--purple);
 
-                    background-image: url('/6_t/Rectangle 18.svg');
+                    background-image: url('/6_t/check.svg');
                     background-size: 15px;
                     background-repeat: no-repeat;
                     background-position: center 4px;
@@ -266,6 +278,8 @@ body {
                     line-height: 100%;
                     letter-spacing: 0%;
                     text-transform: uppercase;
+
+                    color: var(--black);
 
                 }
 
@@ -292,31 +306,31 @@ body {
                 }
 
                 .edit {
-                    background-image: url("6_t/Vector (2).svg");
+                    background-image: url("6_t/pencil.svg");
                     background-repeat: no-repeat;
                     background-position: center;
                     border: none;
                 }
 
                 .edit:active {
-                    background-image: url("6_t/Vector (4).svg");
+                    background-image: url("6_t/pencil-blue.svg");
                 }
 
                 .delete {
-                    background-image: url("/6_t/trash-svgrepo-com 1.svg");
+                    background-image: url("/6_t/trash.svg");
                     background-repeat: no-repeat;
                     border: none;
                 }
 
                 .delete:active {
-                    background-image: url("/6_t/trash-svgrepo-com 1 (1).svg");
+                    background-image: url("/6_t/trash-red.svg");
                 }
             }
         }
 
         .hr {
             border-bottom: none;
-            border-color: $purple;
+            border-color: var(--purple);
             opacity: 50%;
 
             width: 100%;
@@ -326,10 +340,10 @@ body {
     }
 
     .btn-create {
-        background-color: $purple;
-        box-shadow: 0 0 4px 0 $purple;
+        background-color: var(--purple);
+        box-shadow: 0 0 4px 0 var(--purple);
 
-        background-image: url("6_t/Vector (3).svg");
+        background-image: url("6_t/plus.svg");
         background-repeat: no-repeat;
         background-position: center;
 
@@ -347,8 +361,8 @@ body {
     }
 
     .btn-create:active {
-        background-color: #534CC2;
-        box-shadow: 0 0 4px 0 $purple;
+        background-color: var(--purple-darker);
+        box-shadow: 0 0 4px 0 var(--purple);
     }
 
     .create-display {
@@ -358,7 +372,7 @@ body {
         width: 100vw;
         height: 100vh;
 
-        background-color: #252525B2;
+        background-color: var(--windowBg--color);
 
         .create-window {
             margin: 118px auto 0 auto;
@@ -366,9 +380,9 @@ body {
             width: 500px;
             height: 289px;
 
-            background-color: $white;
+            background-color: var(--white);
 
-            border: 1px solid $purple;
+            border: 1px solid var(--border);
             border-radius: 16px;
 
             padding: 18px 30px;
@@ -381,6 +395,7 @@ body {
                 line-height: 100%;
                 letter-spacing: 0%;
                 text-transform: uppercase;
+                color: var(--black);
 
                 margin-bottom: 25px;
             }
@@ -389,7 +404,9 @@ body {
                 width: 440px;
                 height: 38px;
 
-                border: 1px solid $purple;
+                background-color: transparent;
+
+                border: 1px solid var(--border);
                 border-radius: 5px;
 
                 padding: 8px 16px;
@@ -401,6 +418,7 @@ body {
                 font-size: 16px;
                 line-height: 100%;
                 letter-spacing: 0%;
+                color: var(--black);
 
                 margin-bottom: 128px;
             }
@@ -410,7 +428,7 @@ body {
             }
 
             input::placeholder {
-                color: #C3C1E5;
+                color: var(--grey);
             }
 
             .create-buttons {
@@ -419,14 +437,16 @@ body {
 
                 .create-btn__cancel {
                     @include btn();
-                    border: 1px solid $purple;
-                    color: $purple;
+                    border: 1px solid var(--purple);
+                    color: var(--purple);
+
+                    background-color: transparent;
                 }
 
                 .create-btn__apply {
                     @include btn();
-                    background-color: $purple;
-                    color: $white;
+                    background-color: var(--purple);
+                    color: #F7F7F7;
                 }
             }
         }
